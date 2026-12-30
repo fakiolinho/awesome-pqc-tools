@@ -23,7 +23,7 @@ New to the topic? Start with [What is post-quantum cryptography?](https://postqu
 - [PQC readiness check](https://postquantumcryptography.site/pqc-readiness-check) - Short self-assessment that sorts your systems by migration urgency.
 - [Cloudflare PQ test](https://pq.cloudflareresearch.com/) - Shows whether your browser negotiated post-quantum key agreement with Cloudflare.
 - [testssl.sh](https://github.com/testssl/testssl.sh) - Command-line TLS/SSL scanner for auditing what a server offers.
-
+- [ShorProof](https://shorproof.app) - Free online check of a website's post-quantum key exchange, with steps to fix it, and a directory of which software supports post-quantum encryption.
 ## Crypto inventory (CBOM)
 
 Step one of every migration plan is knowing where you use public-key cryptography.
